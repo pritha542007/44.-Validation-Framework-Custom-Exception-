@@ -1,0 +1,7 @@
+class Invalid extends Exception{ }
+class Validate {
+    public static void main(String[] a){
+        try{ throw new Invalid(); }
+        catch(Exception e){ System.out.println("Invalid Input"); }
+    }
+}
